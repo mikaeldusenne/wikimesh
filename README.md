@@ -19,3 +19,7 @@ When updating dependencies, use a clean Python 3.14.6 environment, regenerate `r
 ## MongoDB upgrades
 
 Persistent MongoDB data is upgraded separately from routine container-image updates. See [the MongoDB upgrade runbook](docs/mongo-upgrade.md) and use `mongo/upgrade.sh`; never jump storage majors by changing the Compose image directly.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
